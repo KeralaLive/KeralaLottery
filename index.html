@@ -82,34 +82,40 @@ body{background:#eef2f5;padding-bottom:20px}
 
 <div class="topbar">KERALA LOTTERY RESULT • FAST & ACCURATE • 3 PM LIVE</div>
 
-<!-- TOP PART - PlayTamil Style -->
-<div class="Title" align="center" style="font-size:24px; padding:14px 6px; line-height:1.4;">
-  DailyKeralaLotteryResult.Vip <br>
-  <span style="font-size:17px;">⏰ Today Result - 3 PM Live Update</span>
-</div>
-
+<!-- TOP PART - DailyKeralaLotteryResult.Vip -->
 <style>
-.Title {
-  border-radius:11px;
-  color:#fff;
-  text-align:center;
-  padding:6px;
-  border-color:#95d1ec;
-  border-style:groove ridge ridge groove;
-  border-width:2px;
-  background:#36a8da;
-  font-family:Georgia;
-  font-style:italic;
-  font-weight:bold;
-}
+.top-wrap{background:#6b2d0a;border:3px solid #ffcc00;border-radius:30px;margin:8px;padding:12px 12px 20px}
+.logo-box{background:#e91e7f;border:3px solid #ffcc00;border-radius:24px;text-align:center;padding:18px 5px 16px}
+.logo-box h1{margin:0;color:#fff;font-size:31px;line-height:1.1;word-break:break-all}
+.logo-box h1 span{color:#ffcc00}
+.logo-box p{margin:10px 0 0;color:#fff;font-size:13px;letter-spacing:4px}
+.today-pill{background:#ffcc00;color:#000;text-align:center;padding:14px 10px;border-radius:30px;font-weight:900;font-size:20px;margin:12px 10px 0}
+.hero{text-align:center;padding:12px 10px 0}
+.hero h2{color:#fff;font-size:46px;margin:12px 0 0;line-height:1.1}
+.hero h2 span{color:#ffcc00}
+.hero p{color:#fff;font-size:19px;margin:12px 0 18px}
+.search{background:#fff;border:3px solid #ffcc00;border-radius:16px;display:flex;padding:5px}
+.search input{flex:1;border:0;outline:0;padding:13px 12px;font-size:17px;color:#666}
+.search button{background:#6b2d0a;color:#fff;border:2px solid #ffcc00;border-radius:12px;padding:13px 26px;font-weight:900;font-size:18px}
 </style>
-  
-<!-- CLEAN SEARCH BOX - LIKE SCREENSHOT -->
-<div style="background:white; display:flex; align-items:center; gap:8px; padding:6px 6px 6px 20px; border-radius:20px; box-shadow:0 4px 15px rgba(0,0,0,0.08);">
-  <input id="q" type="text" placeholder="Ticket or series, e.g. SA286401" style="flex:1; border:none; outline:none; font-size:17px; background:transparent; color:#333;">
-  <button onclick="searchNow()" style="background:#6D6CF2; color:white; border:none; padding:13px 24px; border-radius:14px; font-size:17px; font-weight:bold; cursor:pointer;">Search</button>
+
+<div class="top-wrap">
+  <div class="logo-box">
+    <h1>DailyKeralaLottery<br><span>Result.Vip</span></h1>
+    <p>FAST • TRUSTED • DAILY 3 PM</p>
+  </div>
+
+  <div class="today-pill">✨ TODAY'S DRAW - MONDAY</div>
+
+  <div class="hero">
+    <h2>Kerala Lottery<br><span>Result Today Live</span></h2>
+    <p>Daily 3 PM Result • Fast Update</p>
+    <div class="search">
+      <input type="text" id="ticketInput" placeholder="Enter Ticket Number... Eg: BT 123456">
+      <button onclick="checkTicket()">Check</button>
+    </div>
+  </div>
 </div>
-<div id="out"></div>
 <div id="out"></div>
 
 <script>
