@@ -108,15 +108,23 @@ async function loadResults(){
   const d = await r.json();
   const t = d["01-12-2026"];
   const nums = document.querySelectorAll('.num');
-
   function show(el, val){
+    // Updating aanenkil ellam 2nd pole valuthayi kanikkum
+    if(val === "Updating" || (Array.isArray(val) && val.length === 1 && val[0] === "Updating")){
+      el.textContent = "Updating";
+      el.style.fontSize = "28px";
+      el.style.fontWeight = "bold";
+      el.style.color = "#000";
+      el.style.textAlign = "left";
+      el.innerHTML = "Updating";
+      return;
+    }
     if(Array.isArray(val)){
       el.innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px">' + val.map(n => `<span style="background:#f8f8f8;border:1px solid #ddd;padding:5px 9px;border-radius:6px;font-weight:bold;font-size:14px">${n}</span>`).join('') + '</div>';
     } else {
       el.textContent = val;
     }
   }
-
   show(nums[0], t['1st_prize']);
   show(nums[1], t['consolation']);
   show(nums[2], t['2nd_prize']);
