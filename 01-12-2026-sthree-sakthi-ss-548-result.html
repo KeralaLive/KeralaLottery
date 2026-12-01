@@ -120,7 +120,7 @@ async function loadResults(){
       return;
     }
     if(Array.isArray(val)){
-      el.innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px">' + val.map(n => `<span style="background:#f8f8f8;border:1px solid #ddd;padding:5px 9px;border-radius:6px;font-weight:bold;font-size:14px">${n}</span>`).join('') + '</div>';
+      el.innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px">' + val.map(n => `<span style="background:#f8f8f8;border:1px solid #ddd;padding:5px 9px;border-radius:6px;font-weight:bold;font-size:19px">${n}</span>`).join('') + '</div>';
     } else {
       el.textContent = val;
     }
