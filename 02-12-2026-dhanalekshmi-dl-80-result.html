@@ -27,37 +27,39 @@ body{font-family:sans-serif; text-align:center; margin:0; background:#fff7e6;}
 </div>
 
 <div class="box p1">
-  <h2 style="margin:0;">🏆 1st PRIZE</h2>
-  <p style="font-size:32px; font-weight:bold; margin:8px 0;" id="p1">Rs. 1,00,00,000</p>
-  <p style="font-size:26px; font-weight:bold; margin:0; background:#fff; padding:10px; border-radius:10px;" id="win">Loading...</p>
+  <h2 style="margin:0;">🏆 1st PRIZE - Rs. 1,00,00,000</h2>
+  <p style="font-size:26px; font-weight:bold; margin:10px 0 0; background:#fff; padding:10px; border-radius:10px;" id="win">Loading...</p>
   <p id="status">Result will be updated here after 3 PM</p>
 </div>
 
 <div class="box p2">
-  <h2 style="margin:0;">🥈 2nd PRIZE</h2>
-  <p style="font-size:26px; font-weight:bold; margin:8px 0 0;" id="p2">Rs. 30,00,000</p>
-  <p id="win2">Awaiting...</p>
+  <h2 style="margin:0;">🥈 2nd PRIZE - Rs. 30,00,000</h2>
+  <p style="font-size:22px; font-weight:bold;" id="win2">Awaiting...</p>
 </div>
 
 <div class="box p3">
-  <h2 style="margin:0; color:#fff;">🥉 3rd PRIZE</h2>
-  <p style="font-size:26px; font-weight:bold; margin:8px 0 0; color:#fff;" id="p3">Rs. 5,00,000</p>
-  <p style="color:#fff;" id="win3">Awaiting...</p>
+  <h2 style="margin:0; color:#fff;">🥉 3rd PRIZE - Rs. 5,00,000</h2>
+  <p style="font-size:22px; font-weight:bold; color:#fff;" id="win3">Awaiting...</p>
 </div>
 
 <div class="other">
   <h3 style="text-align:center;">Full Result - All Prizes</h3>
-  <p><b>Consolation Prize: Rs. 1,00,000</b></p>
+  <p><b>Consolation Prize: Rs. 5,000 (11 Numbers)</b></p>
   <div class="numbox" id="consolation">Awaiting...</div>
-  <p><b>4th Prize: Rs. 5,000</b></p>
+  <p><b>4th Prize: Rs. 5,000 (19 Numbers)</b></p>
   <div class="numbox" id="list4">Awaiting...</div>
-  <p><b>5th Prize: Rs. 1,000</b></p>
+  <p><b>5th Prize: Rs. 2,000 (6 Numbers)</b></p>
   <div class="numbox" id="list5">Awaiting...</div>
-  <p><b>6th Prize: Rs. 500</b></p>
+  <p><b>6th Prize: Rs. 1,000 (25 Numbers)</b></p>
   <div class="numbox" id="list6">Awaiting...</div>
-  <p><b>7th Prize: Rs. 100</b></p>
+  <p><b>7th Prize: Rs. 500 (76 Numbers)</b></p>
   <div class="numbox" id="list7">Awaiting...</div>
+  <p><b>8th Prize: Rs. 200 (96 Numbers)</b></p>
+  <div class="numbox" id="list8">Awaiting...</div>
+  <p><b>9th Prize: Rs. 100 (138 Numbers)</b></p>
+  <div class="numbox" id="list9">Awaiting...</div>
   <p><b>Ticket Price:</b> Rs. 50</p>
+  <p style="font-size:12px; color:#666;">4th to 9th Prize: Last 4 digits match cheythal mathi. Any series.</p>
 </div>
 
 <script>
@@ -67,14 +69,12 @@ fetch('result.json')
     document.getElementById('win').innerText = data.winning_number || "Awaiting Result...";
     document.getElementById('win2').innerText = data.winning_number_2 || "Awaiting...";
     document.getElementById('win3').innerText = data.winning_number_3 || "Awaiting...";
-    document.getElementById('p1').innerText = data.prize1;
-    document.getElementById('p2').innerText = data.prize2;
-    document.getElementById('p3').innerText = data.prize3;
-    // 140 numbers vare list cheyyan
     if(data.prize4) document.getElementById('list4').innerText = data.prize4.join(" , ");
     if(data.prize5) document.getElementById('list5').innerText = data.prize5.join(" , ");
     if(data.prize6) document.getElementById('list6').innerText = data.prize6.join(" , ");
     if(data.prize7) document.getElementById('list7').innerText = data.prize7.join(" , ");
+    if(data.prize8) document.getElementById('list8').innerText = data.prize8.join(" , ");
+    if(data.prize9) document.getElementById('list9').innerText = data.prize9.join(" , ");
     if(data.consolation) document.getElementById('consolation').innerText = data.consolation.join(" , ");
     if(data.winning_number != "Awaiting Result...") document.getElementById('status').innerText = "Result Declared - Updated";
   })
