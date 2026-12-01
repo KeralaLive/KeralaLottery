@@ -108,16 +108,25 @@ async function loadResults(){
   const d = await r.json();
   const t = d["01-12-2026"];
   const nums = document.querySelectorAll('.num');
-  nums[0].textContent = t['1st_prize'];
-  nums[1].textContent = t['consolation'];
-  nums[2].textContent = t['2nd_prize'];
-  nums[3].textContent = t['3rd_prize'];
-  nums[4].textContent = t['4th_prize'];
-  nums[5].textContent = t['5th_prize'];
-  nums[6].textContent = t['6th_prize'];
-  nums[7].textContent = t['7th_prize'];
-  nums[8].textContent = t['8th_prize'];
-  nums[9].textContent = t['9th_prize'];
+
+  function show(el, val){
+    if(Array.isArray(val)){
+      el.innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px">' + val.map(n => `<span style="background:#f8f8f8;border:1px solid #ddd;padding:5px 9px;border-radius:6px;font-weight:bold;font-size:14px">${n}</span>`).join('') + '</div>';
+    } else {
+      el.textContent = val;
+    }
+  }
+
+  show(nums[0], t['1st_prize']);
+  show(nums[1], t['consolation']);
+  show(nums[2], t['2nd_prize']);
+  show(nums[3], t['3rd_prize']);
+  show(nums[4], t['4th_prize']);
+  show(nums[5], t['5th_prize']);
+  show(nums[6], t['6th_prize']);
+  show(nums[7], t['7th_prize']);
+  show(nums[8], t['8th_prize']);
+  show(nums[9], t['9th_prize']);
 }
 loadResults();
 </script>
