@@ -102,6 +102,25 @@ body{margin:0;font-family:Arial,sans-serif;background:#fff8e1;padding-bottom:70p
   <a href="https://DailyKeralaLotteryResult.Vip"><b>📊</b>Chart</a>
   <a href="https://DailyKeralaLotteryResult.Vip"><b>📅</b>Yesterday</a>
 </div>
+  <script>
+async function loadResults(){
+  const r = await fetch('/results.json?v='+Date.now());
+  const d = await r.json();
+  const t = d["01-12-2026"];
+  const nums = document.querySelectorAll('.num');
+  nums[0].textContent = t['1st_prize'];
+  nums[1].textContent = t['consolation'];
+  nums[2].textContent = t['2nd_prize'];
+  nums[3].textContent = t['3rd_prize'];
+  nums[4].textContent = t['4th_prize'];
+  nums[5].textContent = t['5th_prize'];
+  nums[6].textContent = t['6th_prize'];
+  nums[7].textContent = t['7th_prize'];
+  nums[8].textContent = t['8th_prize'];
+  nums[9].textContent = t['9th_prize'];
+}
+loadResults();
+</script>
 
 </body>
 </html>
