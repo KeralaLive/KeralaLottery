@@ -1,12 +1,13 @@
 {
   "01-12-2026": {
-    "1st_prize": "123456",
-    "2nd_prize": "234567",
-    "3rd_prize": "345678"
-  },
-  "30-11-2026": {
-    "1st_prize": "111111",
-    "2nd_prize": "222222",
-    "3rd_prize": "333333"
+    "1st_prize": "TEST1",
+    "2nd_prize": "TEST2",
+    "3rd_prize": "TEST3",
+    "4th_prize": "TEST4",
+    "5th_prize": "TEST5",
+    "6th_prize": "TEST6",
+    "7th_prize": "TEST7",
+    "8th_prize": "TEST8",
+    "9th_prize": "TEST9"
   }
 }
