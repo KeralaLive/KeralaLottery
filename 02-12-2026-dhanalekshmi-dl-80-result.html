@@ -15,11 +15,20 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#fff8e1;margin:0;padding
 .header p{margin:4px 0;color:#666}
 .live{display:inline-block;background:#e53935;color:#fff;padding:5px 14px;border-radius:20px;font-size:13px;animation:blink 1s infinite}
 @keyframes blink{50%{opacity:.5}}
-.winner-card{background:linear-gradient(135deg,#ffd700,#fff176,#ffca28);border:3px solid #f9a825;border-radius:20px;padding:22px 12px;text-align:center;margin:16px 0;box-shadow:0 8px 25px rgba(255,193,7,.4);position:relative;overflow:hidden}
+
+/* HIGHLIGHT CARDS */
+.winner-card{background:linear-gradient(135deg,#FFD700,#FFF176,#FFCA28);border:3px solid #F9A825;border-radius:20px;padding:22px 12px;text-align:center;margin:16px 0;box-shadow:0 8px 30px rgba(255,193,7,.55);position:relative;overflow:hidden}
 .winner-card:before{content:"🎉 🎉 🎉";position:absolute;top:8px;left:0;right:0;font-size:18px}
-.winner-card h2{margin:12px 0 0;color:#b71c1c;font-size:20px}
-.winner-num{font-size:48px;font-weight:900;letter-spacing:4px;margin:8px 0;color:#000;text-shadow:2px 2px 0 #fff}
-.winner-card p{margin:2px 0;font-weight:600}
+.winner-card h2{margin:12px 0 0;color:#b71c1c;font-size:21px}
+.winner-num{font-size:50px;font-weight:900;letter-spacing:4px;margin:8px 0;color:#000;text-shadow:2px 2px 0 #fff}
+.winner-card p{margin:2px 0;font-weight:700}
+.second-card{background:linear-gradient(135deg,#1976D2,#42A5F5,#BBDEFB);border:3px solid #1565C0;border-radius:20px;padding:20px 12px;text-align:center;margin:16px 0;box-shadow:0 8px 25px rgba(25,118,210,.4)}
+.second-card h2{margin:0;color:#fff;font-size:20px;text-shadow:1px 1px 2px rgba(0,0,0,.3)}
+.second-num{font-size:42px;font-weight:900;letter-spacing:3px;margin:8px 0;color:#fff;text-shadow:2px 2px 0 #0D47A1;background:#0D47A1;display:inline-block;padding:5px 18px;border-radius:12px}
+.third-card{background:linear-gradient(135deg,#7B1FA2,#AB47BC,#E1BEE7);border:3px solid #6A1B9A;border-radius:20px;padding:20px 12px;text-align:center;margin:16px 0;box-shadow:0 8px 25px rgba(123,31,162,.4)}
+.third-card h2{margin:0;color:#fff;font-size:20px;text-shadow:1px 1px 2px rgba(0,0,0,.3)}
+.third-num{font-size:40px;font-weight:900;letter-spacing:3px;margin:8px 0;color:#fff;text-shadow:2px 2px 0 #4A148C;background:#4A148C;display:inline-block;padding:5px 18px;border-radius:12px}
+
 .check-box{background:#fff;border:2px solid #1976d2;border-radius:16px;padding:16px;text-align:center;margin:16px 0}
 .check-box input{width:70%;padding:12px;font-size:18px;text-align:center;border:2px solid #ddd;border-radius:10px;text-transform:uppercase;font-weight:bold;outline:none}
 .check-box button{background:#1976d2;color:#fff;border:none;padding:12px 18px;border-radius:10px;font-size:16px;font-weight:bold;margin-top:10px;cursor:pointer;width:100%}
@@ -27,15 +36,13 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#fff8e1;margin:0;padding
 .card{background:#fff;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 2px 12px rgba(0,0,0,.06)}
 .card h3{text-align:center;margin:0 0 12px;font-size:18px;color:#333}
 .card h3 span{background:#e3f2fd;padding:4px 12px;border-radius:20px}
-table{width:100%;border-collapse:collapse}
-td,th{border:1px solid #eee;padding:10px;text-align:center;font-weight:600}
-th{background:#1976d2;color:#fff}
 .cons-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.cons-grid div{background:#e3f2fd;padding:12px 5px;border-radius:10px;font-weight:800;font-size:14px;border:1px solid #bbdefb}
+.cons-grid div{background:#e3f2fd;padding:12px 5px;border-radius:10px;font-weight:900;font-size:15px;border:1px solid #bbdefb;color:#000}
+/* BOLD NUMBERS - BAAKI ELLAM */
 .num-grid{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.num-grid span{background:#f1f8e9;border:1px solid #c5e1a5;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px}
-.second{font-size:24px;color:#1565c0}
-.third{font-size:22px;color:#6a1b9a}
+.num-grid span{background:#f1f8e9;border:2px solid #aed581;padding:9px 13px;border-radius:8px;font-weight:900;font-size:16px;color:#000}
+.bold-para{text-align:center;line-height:2.2;font-weight:900;font-size:16px;color:#000;background:#fff;padding:15px;border-radius:10px;border:2px solid #eee}
+.bold-para-7{line-height:2.2;font-weight:900;font-size:16px;color:#000}
 .footer{text-align:center;color:#888;font-size:12px;padding:15px;line-height:1.6}
 .whatsapp{background:#25D366;color:#fff;display:block;text-align:center;padding:14px;border-radius:12px;font-weight:bold;text-decoration:none;font-size:17px;margin:14px 0}
 </style>
@@ -51,7 +58,7 @@ th{background:#1976d2;color:#fff}
 <p style="color:green;font-weight:bold;">✔️ Official Result Declared</p>
 </div>
 
-<!-- 1ST PRIZE -->
+<!-- 1ST PRIZE - HIGHLIGHT GOLD -->
 <div class="winner-card">
 <h2>🏆 1st Prize - ₹ 1 CRORE 🏆</h2>
 <div class="winner-num">DX 936197</div>
@@ -68,7 +75,7 @@ th{background:#1976d2;color:#fff}
 <div id="checkResult"></div>
 </div>
 
-<!-- CONSOLATION -->
+<!-- CONSOLATION - BOLD -->
 <div class="card">
 <h3><span>Consolation Prize - ₹ 5,000</span></h3>
 <div class="cons-grid">
@@ -78,143 +85,67 @@ th{background:#1976d2;color:#fff}
 <div>DY 936197</div><div>DZ 936197</div>
 <div style="background:#fff3e0;">DX ⭐ Winner</div>
 </div>
-<p style="text-align:center;font-size:13px;color:#666;">Same number, bakki ella series-um consolation</p>
+<p style="text-align:center;font-size:13px;color:#666;font-weight:700;">Same number, bakki ella series-um consolation</p>
 </div>
 
-<!-- 2ND -->
-<div class="card" style="border-left:6px solid #1976d2;">
-<h3><span>2nd Prize - ₹ 30 Lakhs</span></h3>
-<table><tr><th>Ticket No</th></tr><tr><td class="second">DS 968421</td></tr></table>
+<!-- 2ND - HIGHLIGHT BLUE -->
+<div class="second-card">
+<h2>🥈 2nd Prize - ₹ 30 Lakhs 🥈</h2>
+<div class="second-num">DS 968421</div>
+<p style="margin:0;color:#fff;font-weight:800;">Ticket No: DS 968421</p>
 </div>
 
-<!-- 3RD -->
-<div class="card" style="border-left:6px solid #7b1fa2;">
-<h3><span>3rd Prize - ₹ 5 Lakhs</span></h3>
-<table><tr><th>Ticket No</th></tr><tr><td class="third">DW 395494</td></tr></table>
+<!-- 3RD - HIGHLIGHT PURPLE -->
+<div class="third-card">
+<h2>🥉 3rd Prize - ₹ 5 Lakhs 🥉</h2>
+<div class="third-num">DW 395494</div>
+<p style="margin:0;color:#fff;font-weight:800;">Ticket No: DW 395494</p>
 </div>
 
-<!-- 4TH -->
+<!-- 4TH - BOLD -->
 <div class="card">
 <h3><span>4th Prize - ₹ 5,000</span></h3>
-<p style="text-align:center;color:#e65100;font-weight:bold;">2007  2484  2731  2849  3791  4440  4560  4831  5270  6419  6735  7253  7463  7693  7928  8340  8682  8701  8908</p>
+<p class="bold-para">2007  2484  2731  2849  3791  4440  4560  4831  5270  6419  6735  7253  7463  7693  7928  8340  8682  8701  8908</p>
 </div>
 
-<!-- 5TH -->
+<!-- 5TH - BOLD -->
 <div class="card">
 <h3><span>5th Prize - ₹ 2,000</span></h3>
 <div class="num-grid">
 <span>2007</span><span>2484</span><span>2731</span><span>2849</span><span>3791</span><span>4440</span><span>4560</span><span>4831</span><span>5270</span><span>6419</span><span>6735</span><span>7253</span><span>7463</span><span>7693</span><span>7928</span><span>8340</span><span>8682</span><span>8701</span><span>8908</span>
 </div>
-<p style="text-align:center;font-size:12px;color:#666;">Last 4 digits nokku - Series nokkanda</p>
+<p style="text-align:center;font-size:12px;color:#666;font-weight:700;">Last 4 digits nokku - Series nokkanda</p>
 </div>
 
-<!-- 6th PRIZE - FULL -->
+<!-- 6TH - BOLD -->
 <div class="card">
 <h3><span>6th Prize - ₹ 1000</span></h3>
 <div class="num-grid">
 <span>0148</span><span>0164</span><span>1199</span><span>1261</span><span>1366</span><span>2038</span><span>2048</span><span>2937</span><span>3045</span><span>3367</span><span>3613</span><span>3798</span><span>4486</span><span>4922</span><span>5283</span><span>5445</span><span>6123</span><span>7154</span><span>7539</span><span>8261</span><span>8931</span><span>9085</span><span>9214</span><span>9350</span><span>9457</span>
 </div>
-<p style="text-align:center;font-size:12px;color:#666;">Last 4 digits nokku - Series nokkanda</p>
+<p style="text-align:center;font-size:12px;color:#666;font-weight:700;">Last 4 digits nokku - Series nokkanda</p>
 </div>
 
-<!-- 7th PRIZE - ₹ 500 - FULL LIST -->
-<div style="background:#fff;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 2px 12px rgba(0,0,0,.06);">
-<h3 style="text-align:center;margin:0 0 12px;font-size:18px;"><span style="background:#e3f2fd;padding:4px 12px;border-radius:20px;">7th Prize - ₹ 100 - FULL LIST</span></h3>
-
-<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0141</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0188</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0280</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0381</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0396</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0620</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0857</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">0868</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1096</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1130</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1187</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1663</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1695</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1839</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1864</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">1872</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2184</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2224</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2298</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2334</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2472</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2505</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2590</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2614</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2897</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2959</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">2974</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3200</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3287</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3369</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3633</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3642</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3774</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">3950</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">4031</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">4156</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">4243</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">4300</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">4580</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">4596</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5141</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5152</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5179</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5327</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5381</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5491</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5494</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5509</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5548</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5661</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5751</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5853</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">5864</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">6004</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">6448</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">6496</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">6558</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">6594</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7113</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7300</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7381</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7604</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7664</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7810</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7833</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">7960</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">8063</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">8248</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">8670</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">8699</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">8704</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">8833</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">9101</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">9177</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">9261</span>
-<span style="background:#fff3e0;border:1px solid #ffcc80;padding:8px 12px;border-radius:8px;font-weight:800;font-size:15px;">9979</span>
-</div>
-<p style="text-align:center;font-size:12px;color:#666;margin:10px 0 0;">Last 4 digits nokku - Series nokkanda | Dhanalekshmi 02-12-2026</p>
+<!-- 7TH - BOLD -->
+<div class="card">
+<h3><span>7th Prize - ₹ 100</span></h3>
+<p class="bold-para bold-para-7">0141 0188 0280 0381 0396 0620 0857 0868 1096 1130 1187 1663 1695 1839 1864 1872 2184 2224 2298 2334 2472 2505 2590 2614 2897 2959 2974 3200 3287 3369 3633 3642 3774 3950 4031 4156 4243 4300 4580 4596 5141 5152 5179 5327 5381 5491 5494 5509 5548 5661 5751 5853 5864 6004 6448 6496 6558 6594 7113 7300 7381 7604 7664 7810 7833 7960 8063 8248 8670 8699 8704 8833 9101 9177 9261 9979</p>
+<p style="text-align:center;font-size:12px;color:#666;font-weight:700;">Last 4 digits nokku - Series nokkanda</p>
 </div>
 
-<!-- 8th PRIZE - ₹ 50 - FULL -->
-<h3 style="text-align:center;">8th Prize - ₹ 200</h3>
-<p style="text-align:center; line-height:2; font-weight:bold; background:#fff; padding:15px; border-radius:10px;">
-0022  0070  0092  0343  0435  0462  0513  0548  0573  0693  0816  0863  1348  1606  1644  1742  1787  1794  1838  1956  2062  2182  2226  2234  2272  2518  2635  2745  2804  2825  2868  3030  3161  3301  3354  3709  3737  3738  3851  3871  3876  3930  4164  4167  4182  4240  4282  4298  4367  4659  4705  4795  4830  4832  4880  5012  5042  5087  5097  5104  5199  5223  5333  5353  5384  5475  5483  5660  6059  6254  6288  6500  6904  6956  7017  7067  7145  7258  7329  7400  7708  7803  8042  8066  8111  8266  8688  8698  9116  9117  9247  9275  9325  9459  9764  9881
-</p>
-<p style="text-align:center;font-size:12px;color:#666;">Last 4 digits nokku</p>
+<!-- 8TH - BOLD -->
+<div class="card">
+<h3><span>8th Prize - ₹ 200</span></h3>
+<p class="bold-para">0022 0070 0092 0343 0435 0462 0513 0548 0573 0693 0816 0863 1348 1606 1644 1742 1787 1794 1838 1956 2062 2182 2226 2234 2272 2518 2635 2745 2804 2825 2868 3030 3161 3301 3354 3709 3737 3738 3851 3871 3876 3930 4164 4167 4182 4240 4282 4298 4367 4659 4705 4795 4830 4832 4880 5012 5042 5087 5097 5104 5199 5223 5333 5353 5384 5475 5483 5660 6059 6254 6288 6500 6904 6956 7017 7067 7145 7258 7329 7400 7708 7803 8042 8066 8111 8266 8688 8698 9116 9117 9247 9275 9325 9459 9764 9881</p>
+<p style="text-align:center;font-size:12px;color:#666;font-weight:700;">Last 4 digits nokku</p>
+</div>
 
-<!-- 9th PRIZE - ₹ 20 - FULL -->
-<h3 style="text-align:center;">9th Prize - ₹ 20</h3>
-<p style="text-align:center; line-height:2; font-weight:bold; background:#fff; padding:15px; border-radius:10px;">
-0086  0210  0218  0303  0318  0366  0385  0457  0517  0560  0596  0783  0842  0847  0987  1054  1108  1323  1361  1499  1608  1698  1738  1748  1867  2008  2185  2202  2218  2235  2331  2335  2559  2608  2707  2732  2764  2800  2875  2894  2968  3087  3256  3269  3284  3302  3329  3337  3475  3528  3617  3690  3778  3865  3932  3986  4033  4101  4272  4304  4431  4521  4537  4573  4584  4673  4727  4778  4836  4979  5023  5260  5264  5309  5380  5399  5427  5448  5514  5543  5608  5628  5629  5899  5998  6040  6166  6173  6201  6242  6292  6420  6440  6493  6540  6557  6717  6722  6728  6755  6760  6800  6981  7094  7166  7184  7254  7322  7363  7535  7565  7614  7677  7752  7804  7830  7917  7995  8065  8114  8443  8473  8490  8615  8737  8777  8950  8993  9176  9260  9503  9665  9671  9694  9734  9874  9934  9990
-</p>
-<p style="text-align:center;font-size:12px;color:#666;">Last 4 digits nokku</p>
+<!-- 9TH - BOLD -->
+<div class="card">
+<h3><span>9th Prize - ₹ 20</span></h3>
+<p class="bold-para">0086 0210 0218 0303 0318 0366 0385 0457 0517 0560 0596 0783 0842 0847 0987 1054 1108 1323 1361 1499 1608 1698 1738 1748 1867 2008 2185 2202 2218 2235 2331 2335 2559 2608 2707 2732 2764 2800 2875 2894 2968 3087 3256 3269 3284 3302 3329 3337 3475 3528 3617 3690 3778 3865 3932 3986 4033 4101 4272 4304 4431 4521 4537 4573 4584 4673 4727 4778 4836 4979 5023 5260 5264 5309 5380 5399 5427 5448 5514 5543 5608 5628 5629 5899 5998 6040 6166 6173 6201 6242 6292 6420 6440 6493 6540 6557 6717 6722 6728 6755 6760 6800 6981 7094 7166 7184 7254 7322 7363 7535 7565 7614 7677 7752 7804 7830 7917 7995 8065 8114 8443 8473 8490 8615 8737 8777 8950 8993 9176 9260 9503 9665 9671 9694 9734 9874 9934 9990</p>
+<p style="text-align:center;font-size:12px;color:#666;font-weight:700;">Last 4 digits nokku</p>
+</div>
 
 <a class="whatsapp" href="https://wa.me/?text=Kerala%20Lottery%20Result%2002-12-2026%20-%201st%20Prize%20DX%20936197%20-%201%20Crore!%20Check%20cheyyu">📲 WhatsApp-il Share Cheyyu</a>
 
@@ -223,7 +154,6 @@ Source: Kerala State Lotteries Dept.<br>
 Prize kittiyal ticket-um ID proof-um aayi 30 divasathinullil prize claim cheyyanam.<br>
 © Kerala Lottery Result Today - 02-12-2026
 </div>
-
 </div>
 
 <script>
@@ -236,11 +166,19 @@ function checkTicket(){
   if(["DN 936197","DO 936197","DP 936197","DR 936197","DS 936197","DT 936197","DU 936197","DV 936197","DW 936197","DY 936197","DZ 936197"].includes(v)){el.innerHTML="🎉 Consolation Prize ₹5,000 Adichu!";el.style.color="green";return;}
   if(v=="DS 968421"||v=="DS968421"){el.innerHTML="🎉 2nd Prize ₹30 Lakhs Adichu!";el.style.color="green";return;}
   if(v=="DW 395494"||v=="DW395494"){el.innerHTML="🎉 3rd Prize ₹5 Lakhs Adichu!";el.style.color="green";return;}
-  let fives=["2007","2484","2731","2849","3791","4440","4560","4831","5270","6419","6735","7253","7463","7693","7928","8340","8682","8701","8908"];
-  let sixes=["1935","5215","5456","5933","6416","9168"];
+  let four=["2007","2484","2731","2849","3791","4440","4560","4831","5270","6419","6735","7253","7463","7693","7928","8340","8682","8701","8908"];
+  let five=["2007","2484","2731","2849","3791","4440","4560","4831","5270","6419","6735","7253","7463","7693","7928","8340","8682","8701","8908"];
+  let six=["0148","0164","1199","1261","1366","2038","2048","2937","3045","3367","3613","3798","4486","4922","5283","5445","6123","7154","7539","8261","8931","9085","9214","9350","9457"];
+  let seven=["0141","0188","0280","0381","0396","0620","0857","0868","1096","1130","1187","1663","1695","1839","1864","1872","2184","2224","2298","2334","2472","2505","2590","2614","2897","2959","2974","3200","3287","3369","3633","3642","3774","3950","4031","4156","4243","4300","4580","4596","5141","5152","5179","5327","5381","5491","5494","5509","5548","5661","5751","5853","5864","6004","6448","6496","6558","6594","7113","7300","7381","7604","7664","7810","7833","7960","8063","8248","8670","8699","8704","8833","9101","9177","9261","9979"];
+  let eight=["0022","0070","0092","0343","0435","0462","0513","0548","0573","0693","0816","0863","1348","1606","1644","1742","1787","1794","1838","1956","2062","2182","2226","2234","2272","2518","2635","2745","2804","2825","2868","3030","3161","3301","3354","3709","3737","3738","3851","3871","3876","3930","4164","4167","4182","4240","4282","4298","4367","4659","4705","4795","4830","4832","4880","5012","5042","5087","5097","5104","5199","5223","5333","5353","5384","5475","5483","5660","6059","6254","6288","6500","6904","6956","7017","7067","7145","7258","7329","7400","7708","7803","8042","8066","8111","8266","8688","8698","9116","9117","9247","9275","9325","9459","9764","9881"];
+  let nine=["0086","0210","0218","0303","0318","0366","0385","0457","0517","0560","0596","0783","0842","0847","0987","1054","1108","1323","1361","1499","1608","1698","1738","1748","1867","2008","2185","2202","2218","2235","2331","2335","2559","2608","2707","2732","2764","2800","2875","2894","2968","3087","3256","3269","3284","3302","3329","3337","3475","3528","3617","3690","3778","3865","3932","3986","4033","4101","4272","4304","4431","4521","4537","4573","4584","4673","4727","4778","4836","4979","5023","5260","5264","5309","5380","5399","5427","5448","5514","5543","5608","5628","5629","5899","5998","6040","6166","6173","6201","6242","6292","6420","6440","6493","6540","6557","6717","6722","6728","6755","6760","6800","6981","7094","7166","7184","7254","7322","7363","7535","7565","7614","7677","7752","7804","7830","7917","7995","8065","8114","8443","8473","8490","8615","8737","8777","8950","8993","9176","9260","9503","9665","9671","9694","9734","9874","9934","9990"];
   let last4=num.slice(-4);
-  if(fives.includes(last4)){el.innerHTML="🎉 5th Prize ₹1,000 Adichu!";el.style.color="green";return;}
-  if(sixes.includes(last4)){el.innerHTML="🎉 6th Prize ₹500 Adichu!";el.style.color="green";return;}
+  if(four.includes(last4)){el.innerHTML="🎉 4th Prize ₹5,000 Adichu!";el.style.color="green";return;}
+  if(five.includes(last4)){el.innerHTML="🎉 5th Prize ₹2,000 Adichu!";el.style.color="green";return;}
+  if(six.includes(last4)){el.innerHTML="🎉 6th Prize ₹1000 Adichu!";el.style.color="green";return;}
+  if(seven.includes(last4)){el.innerHTML="🎉 7th Prize ₹100 Adichu!";el.style.color="green";return;}
+  if(eight.includes(last4)){el.innerHTML="🎉 8th Prize ₹200 Adichu!";el.style.color="green";return;}
+  if(nine.includes(last4)){el.innerHTML="🎉 9th Prize ₹20 Adichu!";el.style.color="green";return;}
   el.innerHTML="😔 Sorry, ee ticket-nu prize illa. Nale nokkam!";el.style.color="#d32f2f";
 }
 </script>
