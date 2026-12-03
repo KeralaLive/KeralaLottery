@@ -70,20 +70,81 @@ body{background:#f4f6f8;color:#222}
 <b>Draw Venue:</b> Gorky Bhavan, Thiruvananthapuram<br>
 <b>Ticket Price:</b> ₹50/- | <b>1st Prize:</b> ₹1 Crore</p>
 
-<table class="prize">
-<tr><th>Prize</th><th>Winning Number</th><th>Amount</th></tr>
-<tr class="first"><td>1st Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹1,00,00,000</td></tr>
-<tr><td>Consolation Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹5,000</td></tr>
-<tr><td>2nd Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹30,00,000</td></tr>
-<tr><td>3rd Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹5,00,000</td></tr>
-<tr><td>4th Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹5,000</td></tr>
-<tr><td>5th Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹2,000</td></tr>
-<tr><td>6th Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹1,000</td></tr>
-<tr><td>7th Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹500</td></tr>
-<tr><td>8th Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹200</td></tr>
-<tr><td>9th Prize</td><td class="num">UPDATE AFTER 3 PM</td><td>₹100</td></tr>
-</table>
-<p style="margin-top:10px;font-size:13px;color:#666">* Result will be updated here immediately after 3 PM draw. Please refresh this page.</p>
+<style>
+.prize-wrap{font-family:Arial,sans-serif;max-width:600px;margin:10px auto}
+.prize-head{background:#0a5c36;color:#fff;padding:14px;border-radius:12px 12px 0 0;display:flex;justify-content:space-between;font-weight:bold;font-size:14px}
+.prize-card{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;border-bottom:1px solid #eee;background:#fff}
+.prize-card.first{background:#fff3cd;border-left:5px solid #ffc107}
+.prize-card:last-child{border-radius:0 0 12px 12px;border-bottom:none}
+.prize-left b{display:block;font-size:15px;color:#222}
+.prize-left span{font-size:12px;color:#777}
+.prize-num{font-weight:bold;color:#0a5c36;font-size:14px;text-align:right;line-height:1.4}
+.prize-amt{font-weight:bold;font-size:15px;color:#111;text-align:right;min-width:90px}
+.prize-card.first .prize-amt{font-size:17px;color:#b77900}
+</style>
+
+<div class="prize-wrap">
+  <div class="prize-head"><span>🏆 Prize</span><span>Winning Number</span><span>Amount</span></div>
+
+  <div class="prize-card first">
+    <div class="prize-left"><b>1st Prize</b><span>₹1 Crore</span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹1,00,00,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>Consolation</b><span>Prize</span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹5,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>2nd Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹30,00,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>3rd Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹5,00,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>4th Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹5,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>5th Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹2,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>6th Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹1,000</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>7th Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹500</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>8th Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹200</div>
+  </div>
+
+  <div class="prize-card">
+    <div class="prize-left"><b>9th Prize</b><span></span></div>
+    <div class="prize-num">UPDATE<br>AFTER 3 PM</div>
+    <div class="prize-amt">₹100</div>
+  </div>
 </div>
 
 <div class="card">
