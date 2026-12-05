@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kerala Transport Tracker - Metro, Bus, Train</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#f0f4ff;padding:15px}
+.container{max-width:620px;margin:0 auto}
+h1{text-align:center;color:#1a3a8f;font-size:22px;margin:12px 0 4px}
+p.sub{text-align:center;color:#666;font-size:13px;margin-bottom:14px}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tabs button{flex:1;padding:12px;border:none;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;background:#fff;color:#555}
+.tabs button.active{background:#1a3a8f;color:#fff}
+.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 3px 12px rgba(0,0,0,.08);display:none}
+.card.show{display:block}
+select,input{width:100%;padding:13px;border:1px solid #ddd;border-radius:10px;font-size:15px;margin-bottom:10px;outline:none}
+button.go{width:100%;background:#1a3a8f;color:#fff;border:none;padding:13px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer}
+.detail{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f0f0f0;font-size:14px}
+.live{background:#e8f5e9;border:1px solid #a5d6a7;padding:10px;border-radius:10px;text-align:center;font-size:14px;font-weight:700;color:#1b5e20;margin-top:10px}
+.station{padding:8px 0;border-left:3px solid #1a3a8f;margin-left:8px;padding-left:12px;font-size:14px}
+.note{background:#fff8e1;padding:10px;border-radius:10px;font-size:13px;margin-top:10px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🚌 Kerala Transport Tracker</h1>
+<p class="sub">Metro • KSRTC Bus • Train - Ellam Oru Page il</p>
+
+<div class="tabs">
+<button id="t1" class="active" onclick="showTab('metro')">🚇 Metro</button>
+<button id="t2" onclick="showTab('bus')">🚌 Bus</button>
+<button id="t3" onclick="showTab('train')">🚆 Train</button>
+</div>
+
+<!-- METRO -->
+<div id="metro" class="card show">
+<h3>🚇 Kochi Metro - Aluva ↔ Tripunithura</h3>
+<p style="font-size:13px;color:#666;margin:6px 0">From - To select cheythaal Next Train, Fare kittum</p>
+<label style="font-size:13px;font-weight:700">From</label><select id="mFrom"></select>
+<label style="font-size:13px;font-weight:700">To</label><select id="mTo"></select>
+<button class="go" onclick="findMetro()">Next Train Nokku</button>
+<div id="mOut"></div>
+<div class="note">⏰ Timing: 6 AM - 10 PM | Frequency: 7-10 Min | 25 Stations</div>
+</div>
+
+<!-- BUS -->
+<div id="bus" class="card">
+<h3>🚌 KSRTC Bus - Route Finder</h3>
+<p style="font-size:13px;color:#666;margin:6px 0">Route select cheythaal Fare, Time kittum</p>
+<label style="font-size:13px;font-weight:700">Route</label>
+<select id="busRoute">
+<option value="Kochi-Trivandrum|230|5h 30m">Kochi → Trivandrum</option>
+<option value="Kochi-Kozhikode|210|5h">Kochi → Kozhikode</option>
+<option value="Kottayam-Kochi|75|1h 45m">Kottayam → Kochi</option>
+<option value="Kottayam-Trivandrum|155|3h 30m">Kottayam → Trivandrum</option>
+<option value="Thrissur-Kochi|85|2h">Thrissur → Kochi</option>
+<option value="Kochi-Alappuzha|55|1h 30m">Kochi → Alappuzha</option>
+<option value="Kottayam-Kozhikode|220|5h">Kottayam → Kozhikode</option>
+<option value="Palakkad-Kochi|150|3h 30m">Palakkad → Kochi</option>
+</select>
+<button class="go" onclick="findBus()">Bus Details Nokku</button>
+<div id="bOut"></div>
+<div class="note">💡 Live GPS KSRTC app il mathrame ullu. Ithu Timetable based estimate aanu.<br>🎫 Online Booking: <b>onlineksrtcswift.com</b></div>
+</div>
+
+<!-- TRAIN -->
+<div id="train" class="card">
+<h3>🚆 Train - Kerala Stations</h3>
+<p style="font-size:13px;color:#666;margin:6px 0">Train Number / PNR adikku</p>
+<input id="trainNo" placeholder="Ex: 12625, 16302, PNR Number">
+<button class="go" onclick="findTrain()">Train Status Nokku</button>
+<div id="tOut"></div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
+<button style="padding:8px 12px;border-radius:20px;border:1px solid #ddd;background:#fff;cursor:pointer" onclick="quickTrain('12625')">12625 - Kerala Exp</button>
+<button style="padding:8px 12px;border-radius:20px;border:1px solid #ddd;background:#fff;cursor:pointer" onclick="quickTrain('16302')">16302 - Venad Exp</button>
+<button style="padding:8px 12px;border-radius:20px;border:1px solid #ddd;background:#fff;cursor:pointer" onclick="quickTrain('12081')">12081 - Jan Shatabdi</button>
+</div>
+<div class="note">ℹ️ Train live status nu Railway API key venam. Ippo link vazhi NTES il nokkam.<br>🔗 <b>PNR Status:</b> enquiry.indianrail.gov.in</div>
+</div>
+
+<div style="text-align:center;color:#888;font-size:12px;padding:15px">Kerala Transport Tracker © 2026</div>
+</div>
+
+<script>
+function showTab(id){
+  document.querySelectorAll('.card').forEach(c=>c.classList.remove('show'));
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('show');
+  document.getElementById(id==='metro'?'t1':id==='bus'?'t2':'t3').classList.add('active');
+}
+const stations=["Aluva","Pulinchodu","Companypady","Ambattukavu","Muttom","Kalamassery","Cochin University","Pathadipalam","Edapally","Changampuzha Park","Palarivattom","JLN Stadium","Kaloor","Town Hall","MG Road","Maharaja's College","Ernakulam South","Kadavanthra","Elamkulam","Vyttila","Thaikoodam","Pettah","Vadakkekotta","SN Junction","Tripunithura Terminal"];
+const mf=document.getElementById('mFrom'), mt=document.getElementById('mTo');
+stations.forEach((s,i)=>{ mf.innerHTML+=`<option value="${i}">${s}</option>`; mt.innerHTML+=`<option value="${i}" ${i===24?'selected':''}>${s}</option>`; });
+function findMetro(){
+  const f=+mf.value,t=+mt.value; if(f===t) return alert('Vere station select cheyyu');
+  const dist=Math.abs(t-f); const time=dist*3+2; const fare=dist<=2?20:dist<=5?30:dist<=10?40:dist<=15?50:60;
+  const now=new Date(); const nextMin=7-(now.getMinutes()%7); const nt=new Date(now.getTime()+nextMin*60000);
+  document.getElementById('mOut').innerHTML=`<div class="live">🟢 Next Metro in ${nextMin} Min • ${nt.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'})}</div><div class="detail"><span>Route</span><b>${stations[f]} → ${stations[t]}</b></div><div class="detail"><span>Stations</span><b>${dist} Stations</b></div><div class="detail"><span>Travel Time</span><b>~ ${time} Min</b></div><div class="detail"><span>Fare</span><b>₹${fare}</b></div>`;
+}
+findMetro();
+function findBus(){
+  const v=document.getElementById('busRoute').value.split('|');
+  const fare=v[1], time=v[2], route=v[0];
+  document.getElementById('bOut').innerHTML=`<div class="live">🚌 ${route} - Buses Available</div><div class="detail"><span>Distance</span><b>~ ${Math.round(fare*1.4)} Km</b></div><div class="detail"><span>Travel Time</span><b>${time}</b></div><div class="detail"><span>Ordinary Fare</span><b>₹${fare}</b></div><div class="detail"><span>AC / Super Fast</span><b>₹${+fare+80} - ₹${+fare+150}</b></div><div class="detail"><span>Frequency</span><b>Every 15-30 Min</b></div>`;
+}
+function quickTrain(n){ document.getElementById('trainNo').value=n; findTrain(); }
+function findTrain(){
+  const n=document.getElementById('trainNo').value.trim(); if(!n) return alert('Train Number adikku');
+  const trains={'12625':['Kerala Express','Trivandrum → New Delhi','Daily • 12:30 PM'], '16302':['Venad Express','Trivandrum → Shoranur','Daily • 2:25 PM'], '12081':['Jan Shatabdi','Trivandrum → Kannur','Daily • 6:00 AM']};
+  const info=trains[n]||['Train '+n,'Kerala Route','Check NTES for live status'];
+  document.getElementById('tOut').innerHTML=`<div class="live">🚆 ${info[0]} • ${info[1]}</div><div class="detail"><span>Train No</span><b>${n}</b></div><div class="detail"><span>Route</span><b>${info[1]}</b></div><div class="detail"><span>Timing</span><b>${info[2]}</b></div><div style="display:flex;gap:8px;margin-top:12px"><a href="https://enquiry.indianrail.gov.in/mntes/" target="_blank" style="flex:1;text-align:center;background:#1a3a8f;color:#fff;text-decoration:none;padding:10px;border-radius:9px;font-weight:700;font-size:13px">🔍 Live Status - NTES</a><a href="https://www.pnrstatus.com/" target="_blank" style="flex:1;text-align:center;background:#e8f5e9;color:#1a7a2e;text-decoration:none;padding:10px;border-radius:9px;font-weight:700;font-size:13px">🎫 PNR Status</a></div>`;
+}
+</script>
+</body>
+</html>
