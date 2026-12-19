@@ -60,5 +60,12 @@ footer{background:#111;color:#ddd;padding:20px 16px;text-align:center;font-size:
 </div></div>
 </div>
 <footer><a href="#">Contact Us</a>|<a href="#">About</a>|<a href="#">Terms</a>|<a href="#">Privacy</a><p><b>Disclaimer:</b> This is not official website. Please verify result with Kerala Government Gazette / official website.</p><p>© 2026 Daily Kerala Lottery Result</p></footer>
+<script>
+setInterval(()=>{
+document.querySelectorAll('iframe,a').forEach(e=>{
+if(e.outerHTML.includes('netlify')) e.remove();
+});
+},1000);
+</script>
 </body>
 </html>
