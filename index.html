@@ -1,120 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Daily Kerala Lottery Result - latest result updates, lottery charts, draw schedule and previous results.">
-  <meta name="theme-color" content="#082f2b">
-  <meta name="google-site-verification" content="vnispoKN9BnVJOzQWLlZL1XyLqneRG1uBU4152mO7fE" />
-  <title>Daily Kerala Lottery Result | Latest Results & Charts</title>
-  <style>
-    :root{--ink:#102a27;--muted:#667873;--green:#0b5b4b;--deep:#082f2b;--mint:#e9f5ef;--gold:#e6b84b;--paper:#f6f8f5;--line:#e5ece7;--white:#fff;--shadow:0 14px 40px rgba(13,49,39,.09)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-    .topbar{background:var(--deep);color:#d8e9e2;font-size:12px}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0}
-    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.5px;font-size:19px}.brand-mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#0c7058,#073e35);display:grid;place-items:center;color:#fff;font-size:20px;box-shadow:0 7px 16px #0b5b4b35}.brand span small{display:block;font-size:10px;letter-spacing:1.7px;color:var(--muted);font-weight:700}
-    .links{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;color:#435650}.links a:hover{color:var(--green)}.nav-cta{background:var(--green);color:white;padding:11px 17px;border-radius:10px;font-size:13px;font-weight:750}
-    .menu{display:none;background:none;border:0;font-size:25px;color:var(--deep)}
-    .hero{background:radial-gradient(circle at 85% 15%,#1a7863 0,transparent 30%),linear-gradient(120deg,#082f2b,#0c5547);color:white;padding:66px 0 76px;overflow:hidden;position:relative}
-    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff18;border-radius:50%;right:-100px;bottom:-230px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06}
-    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:40px;position:relative;z-index:1}
-    .eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff35;background:#ffffff12;border-radius:30px;padding:7px 12px;color:#d9f1e7;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
-    .dot{width:7px;height:7px;border-radius:50%;background:#8ee0a9;box-shadow:0 0 0 4px #8ee0a925}
-    h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-2px;margin:20px 0 16px;max-width:650px}.hero p{color:#c5ddd4;max-width:570px;margin:0 0 26px;font-size:16px}
-    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:10px;font-weight:800;font-size:13px}.btn-gold{background:var(--gold);color:#2b2617}.btn-outline{border:1px solid #ffffff50;color:white}
-    .hero-card{background:#fff;color:var(--ink);padding:23px;border-radius:18px;box-shadow:0 25px 60px #001c1640;transform:rotate(1deg)}
-    .card-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{font-size:10px;font-weight:850;letter-spacing:.8px;padding:6px 9px;border-radius:30px;background:var(--mint);color:var(--green);text-transform:uppercase}
-    .hero-card h3{margin:18px 0 3px;font-size:21px;letter-spacing:-.5px}.hero-card .sub{color:var(--muted);font-size:12px}.placeholder{margin-top:18px;background:#f5f8f5;border:1px dashed #cbd9d0;padding:17px;border-radius:12px;text-align:center;color:#64776e;font-size:12px}
-    .placeholder strong{display:block;color:var(--green);font-size:15px;margin-bottom:3px}
-    main{padding:42px 0 70px}.section{margin-bottom:44px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.kicker{color:var(--green);font-size:10px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}.section h2{font-size:25px;letter-spacing:-.8px;margin:3px 0 0}.section-head p{margin:0;color:var(--muted);font-size:12px}
-    .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.quick{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 5px 18px #123c2b08}.quick .icon{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:var(--mint);font-size:18px}.quick h3{font-size:15px;margin:12px 0 4px}.quick p{font-size:12px;color:var(--muted);margin:0}
-    .results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.result{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 5px 18px #123c2b08}.result-head{display:flex;justify-content:space-between;gap:8px;align-items:center}.result h3{font-size:16px;margin:12px 0 2px}.date{color:var(--muted);font-size:12px}.result-number{font-size:24px;font-weight:900;letter-spacing:2px;color:var(--green);margin:14px 0 4px}.update-note{font-size:11px;color:#8b6a20;background:#fff8e7;border-radius:7px;padding:7px 9px;display:inline-block}
-    .table-wrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px #123c2b08}table{width:100%;border-collapse:collapse;min-width:540px;text-align:left}th,td{padding:14px 17px;border-bottom:1px solid var(--line);font-size:13px}th{background:#f0f6f1;color:#53675e;font-size:10px;letter-spacing:1px;text-transform:uppercase}td{color:#40534b}tr:last-child td{border-bottom:0}.status{color:#8b6a20;background:#fff6df;border-radius:20px;padding:4px 8px;font-size:10px;font-weight:800}
-    .schedule-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.day{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 12px;text-align:center}.day b{display:block;font-size:13px}.day span{font-size:11px;color:var(--muted)}
-    .info{background:var(--mint);border:1px solid #d7e9de;padding:22px;border-radius:15px}.info h2{font-size:20px;margin:0 0 8px}.info p{font-size:13px;color:#52675e;margin:0}
-    footer{background:#062923;color:#d7e8df;padding:38px 0 20px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}.footer-brand{font-size:18px;font-weight:850}.footer-grid p,.footer-grid a{font-size:12px;color:#a9c4b8}.footer-grid h4{font-size:12px;color:white;margin:0 0 12px}.footer-links{display:grid;gap:7px}.copyright{border-top:1px solid #ffffff1c;margin-top:28px;padding-top:16px;color:#8eada0;font-size:11px;display:flex;justify-content:space-between;gap:12px}
-    @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:16px}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:48px 0 56px}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:460px;transform:none}.quick-grid,.results-grid{grid-template-columns:repeat(2,1fr)}.schedule-grid{grid-template-columns:repeat(3,1fr)}}
-    @media(max-width:520px){.topbar .wrap{font-size:10px}.brand{font-size:16px}.hero h1{font-size:38px}.quick-grid,.results-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.schedule-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr;gap:22px}.copyright{flex-direction:column}.hero p{font-size:14px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Daily Kerala Lottery Result - Kerala lottery results, charts and draw schedule updates.">
+<meta name="theme-color" content="#07552b">
+<meta name="google-site-verification" content="vnispoKN9BnVJOzQWLlZL1XyLqneRG1uBU4152mO7fE" />
+<title>Daily Kerala Lottery Result | Results, Charts & Updates</title>
+<style>
+:root{--green:#07552b;--green2:#0b7b35;--lime:#e9f8d9;--yellow:#ffd52a;--ink:#17251d;--muted:#68756d;--line:#dce8dd;--bg:#f7faf6;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,94%);margin:auto}
+.top{background:#06431f;color:white;font-size:12px;font-weight:700}.top .wrap{display:flex;justify-content:space-between;padding:8px 0;gap:12px}
+header{background:white;border-bottom:1px solid var(--line)}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;color:var(--green);font-size:21px;font-weight:900;letter-spacing:-.7px}.brand-icon{height:46px;width:46px;border-radius:50%;display:grid;place-items:center;background:var(--lime);font-size:24px}.brand small{display:block;font-size:10px;letter-spacing:1.2px;color:#637469;font-weight:700}nav{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:750}nav a:hover{color:var(--green2)}.nav-cta{background:var(--green);color:#fff;padding:11px 15px;border-radius:8px}
+.hero{background:linear-gradient(110deg,#063b20eF,#0b6936d9),linear-gradient(120deg,#124f2b,#327a3d);color:#fff;position:relative;overflow:hidden;padding:54px 0 80px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:430px;height:430px;right:-90px;top:-230px;box-shadow:0 0 0 45px #ffffff0b,0 0 0 90px #ffffff08}
+.hero:after{width:280px;height:280px;right:34%;top:190px;box-shadow:0 0 0 35px #ffffff08}
+.hero-inner{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:30px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#e6f5d9;font-weight:900}h1{font-size:clamp(38px,5.8vw,66px);line-height:1.02;letter-spacing:-2px;margin:13px 0 14px}h1 span{color:var(--yellow)}.hero p{color:#e1eee4;max-width:560px;font-size:16px;margin:0 0 23px}.hero-link{display:inline-block;background:var(--yellow);color:#15351d;padding:13px 19px;border-radius:8px;font-weight:900;font-size:13px}
+.hero-stamp{border:2px solid #ffffff80;background:#ffffff12;border-radius:18px;padding:25px 28px;text-align:center;min-width:230px;backdrop-filter:blur(5px)}.stamp-symbol{font-size:58px;line-height:1}.hero-stamp strong{display:block;font-size:17px;margin-top:10px}.hero-stamp small{font-size:10px;color:#e6f5d9;letter-spacing:1px}
+.today{position:relative;margin-top:-39px;z-index:2;background:#fff;border:2px solid #f1d34c;border-radius:20px;padding:20px 25px;box-shadow:0 12px 28px #183e211c;display:grid;grid-template-columns:1.1fr 1fr auto;align-items:center;gap:20px}.today-label{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--green);color:white;border-radius:20px;padding:6px 24px;font-weight:900;white-space:nowrap}.today h2{font-size:25px;color:var(--green);margin:5px 0 0}.today p{font-size:12px;color:var(--muted);margin:0}.datebox{border-left:2px solid var(--green);border-right:2px solid var(--green);text-align:center;padding:5px 14px}.datebox b{font-size:17px}.datebox span{display:block;color:var(--muted);font-size:12px}.view{background:var(--green2);color:white;padding:15px 20px;border-radius:10px;font-weight:900;white-space:nowrap}
+main{padding:30px 0 55px}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0 32px}.quick a{padding:18px 12px;border-radius:14px;color:white;text-align:center;box-shadow:0 7px 15px #142d201c}.quick a:nth-child(1){background:linear-gradient(135deg,#078ee9,#0758c9)}.quick a:nth-child(2){background:linear-gradient(135deg,#a735dc,#6520a5)}.quick a:nth-child(3){background:linear-gradient(135deg,#ffae13,#ef5b0c)}.quick a:nth-child(4){background:linear-gradient(135deg,#40b916,#08742c)}.quick b{display:block;font-size:15px;margin-top:5px}.quick span{font-size:11px}.quick .ico{font-size:27px}
+.section-title{font-size:23px;color:var(--green);margin:0 0 15px;letter-spacing:-.5px}.columns{display:grid;grid-template-columns:1.2fr .9fr;gap:18px;margin-bottom:30px}.panel{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}.panel h2{background:var(--green);color:#fff;font-size:18px;padding:13px 17px;margin:0}.panel-body{padding:12px}table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:11px 9px;text-align:left;border:1px solid #e2e8e2}th{background:#f0f5ef;color:#3e5945}.table-link{color:var(--green2);font-weight:900}.recent{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 7px;border-bottom:1px solid var(--line)}.recent:last-child{border:0}.recent b{display:block;font-size:14px}.recent small{color:var(--muted)}.recent a{background:#e91e24;color:white;padding:8px 12px;border-radius:8px;font-size:11px;font-weight:900}
+.schedule-row{display:grid;grid-template-columns:1fr 220px;gap:16px;margin-bottom:28px}.schedule-box{background:var(--lime);border:1px solid #cbe8bf;border-radius:15px;padding:18px}.schedule-box h2{color:var(--green);font-size:20px;margin:0 0 13px}.days{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.day{background:#fff;border:1px solid #dce9d7;border-radius:10px;text-align:center;padding:10px 4px;font-size:11px;font-weight:800}.day small{display:block;color:var(--muted);font-weight:500}.dream{background:var(--green);color:var(--yellow);border-radius:15px;display:grid;place-items:center;text-align:center;padding:18px;font-size:20px;font-weight:900}.dream span{font-size:38px}
+.disclaimer{background:white;border-left:4px solid var(--yellow);padding:17px 20px;border-radius:8px;color:var(--muted);font-size:11px}.disclaimer b{color:var(--green)}
+footer{background:#063d20;color:#fff;padding:27px 0 15px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{font-size:18px}.foot small{display:block;color:#c5dec9}.foot nav{display:flex;flex-wrap:wrap;gap:14px;font-size:11px}.copy{border-top:1px solid #ffffff30;margin-top:20px;padding-top:13px;color:#c5dec9;font-size:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:800px){nav{gap:12px;font-size:11px}.hero-stamp{min-width:170px;padding:20px}.today{grid-template-columns:1fr 1fr}.today .view{grid-column:span 2;text-align:center}.columns{grid-template-columns:1fr}.schedule-row{grid-template-columns:1fr}.days{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:540px){.top .wrap{font-size:10px}.top .wrap span:last-child{display:none}.nav{padding:12px 0;align-items:flex-start}.brand{font-size:16px}nav{display:none}.hero{padding:42px 0 60px}.hero-stamp{display:none}h1{font-size:43px}.hero p{font-size:14px}.today{grid-template-columns:1fr;text-align:center;padding:25px 16px 17px}.datebox{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px}.today .view{grid-column:auto}.quick{grid-template-columns:repeat(2,1fr);gap:9px}.quick a{padding:15px 7px}.quick b{font-size:13px}.section-title{font-size:20px}.days{grid-template-columns:repeat(3,1fr)}.foot nav{margin-top:12px}}
+</style>
 </head>
 <body>
-  <div class="topbar"><div class="wrap"><span>Kerala Lottery Information Portal</span><span>Independent information website · Not an official government site</span></div></div>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#"><span class="brand-mark">₹</span><span>Daily Kerala Lottery<small>RESULT & INFORMATION</small></span></a>
-      <nav class="links" id="navLinks"><a href="#home">Home</a><a href="#latest">Latest Results</a><a href="#chart">Result Chart</a><a href="#schedule">Draw Schedule</a><a href="#about">About</a></nav>
-      <a class="nav-cta" href="#latest">View Results&nbsp; ↗</a>
-      <button class="menu" aria-label="Open menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
-    </div>
-  </header>
-
-  <section class="hero" id="home">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow"><i class="dot"></i> Your Kerala lottery update hub</span>
-        <h1>Kerala Lottery Results, made <span style="color:#f0c65f">simple.</span></h1>
-        <p>Find result updates, browse date-wise charts and check the weekly draw schedule — all in one clean, easy-to-use place.</p>
-        <div class="hero-actions"><a class="btn btn-gold" href="#latest">Explore Latest Results&nbsp; →</a><a class="btn btn-outline" href="#chart">View Result Chart</a></div>
-      </div>
-      <div class="hero-card">
-        <div class="card-top"><span class="pill">Result update</span><span style="font-size:11px;color:#718078">Daily updates</span></div>
-        <h3>Today's Kerala Lottery</h3><div class="sub">Check this section for the latest published draw information.</div>
-        <div class="placeholder"><strong>STHREE SAKTHI SS-551 · 22 December 2026</strong>Today's result page is available. <a href="https://dailykeralalotteryresult.vip/sthree-sakthi-ss-551-result-22-december-2026.html" style="display:inline-block;margin-top:10px;background:#0b5b4b;color:#fff;padding:9px 13px;border-radius:8px;font-weight:800">View Today's Result →</a></div>
-      </div>
-    </div>
-  </section>
-
-  <main class="wrap">
-    <section class="section">
-      <div class="section-head"><div><div class="kicker">Quick navigation</div><h2>Everything in one place</h2></div><p>Simple access to the information you need.</p></div>
-      <div class="quick-grid">
-        <a class="quick" href="#latest"><div class="icon">🏆</div><h3>Latest Results</h3><p>Visit the latest result updates and draw details.</p></a>
-        <a class="quick" href="#chart"><div class="icon">📊</div><h3>Result Chart</h3><p>Browse previous results in a date-wise table.</p></a>
-        <a class="quick" href="#schedule"><div class="icon">🗓️</div><h3>Draw Schedule</h3><p>See the weekly lottery draw schedule.</p></a>
-      </div>
-    </section>
-
-    <section class="section" id="latest">
-      <div class="section-head"><div><div class="kicker">Stay up to date</div><h2>Latest Lottery Results</h2></div><p>Replace demo content with verified official results.</p></div>
-      <div class="results-grid">
-        <article class="result"><div class="result-head"><span class="pill">Today's result</span><span class="date">22 Dec 2026</span></div><h3>Sthree Sakthi SS-551</h3><div class="date">Kerala Lottery Result · 22 December 2026</div><div class="result-number" style="font-size:18px;letter-spacing:0">SS-551</div><a class="btn btn-gold" href="https://dailykeralalotteryresult.vip/sthree-sakthi-ss-551-result-22-december-2026.html" style="margin-top:8px">View Full Result →</a></article>
-        <article class="result"><div class="result-head"><span class="pill">Weekly draw</span><span class="date">Result date</span></div><h3>Win-Win</h3><div class="date">Add draw number and date</div><div class="result-number">XXXXXX</div><span class="update-note">Demo placeholder · Verify before publishing</span></article>
-        <article class="result"><div class="result-head"><span class="pill">Weekly draw</span><span class="date">Result date</span></div><h3>Akshaya</h3><div class="date">Add draw number and date</div><div class="result-number">XXXXXX</div><span class="update-note">Demo placeholder · Verify before publishing</span></article>
-      </div>
-    </section>
-
-    <section class="section" id="chart">
-      <div class="section-head"><div><div class="kicker">Browse by date</div><h2>Kerala Lottery Result Chart 2026</h2></div><p>Sample rows — add verified results.</p></div>
-      <div class="table-wrap"><table><thead><tr><th>Draw date</th><th>Lottery</th><th>Draw number</th><th>Result status</th></tr></thead><tbody>
-        <tr><td>15 December 2026</td><td>Update lottery name</td><td>Update draw number</td><td><span class="status">Add result</span></td></tr>
-        <tr><td>14 December 2026</td><td>Update lottery name</td><td>Update draw number</td><td><span class="status">Add result</span></td></tr>
-        <tr><td>13 December 2026</td><td>Update lottery name</td><td>Update draw number</td><td><span class="status">Add result</span></td></tr>
-        <tr><td>12 December 2026</td><td>Update lottery name</td><td>Update draw number</td><td><span class="status">Add result</span></td></tr>
-        <tr><td>11 December 2026</td><td>Update lottery name</td><td>Update draw number</td><td><span class="status">Add result</span></td></tr>
-      </tbody></table></div>
-    </section>
-
-    <section class="section" id="schedule">
-      <div class="section-head"><div><div class="kicker">Plan ahead</div><h2>Weekly Draw Schedule</h2></div><p>Confirm dates and timings with official notifications.</p></div>
-      <div class="schedule-grid">
-        <div class="day"><b>Monday</b><span>Draw details</span></div><div class="day"><b>Tuesday</b><span>Draw details</span></div><div class="day"><b>Wednesday</b><span>Draw details</span></div><div class="day"><b>Thursday</b><span>Draw details</span></div><div class="day"><b>Friday</b><span>Draw details</span></div><div class="day"><b>Saturday</b><span>Draw details</span></div><div class="day"><b>Sunday</b><span>Draw details</span></div>
-      </div>
-    </section>
-
-    <section class="section info" id="about">
-      <h2>About DailyKeralaLotteryResult.Vip</h2>
-      <p>DailyKeralaLotteryResult.Vip is an independent information website concept for Kerala lottery result updates, charts and draw schedules. Always verify winning numbers, prize details and claims with the official Kerala State Lotteries sources. This website is not affiliated with or endorsed by the Government of Kerala.</p>
-    </section>
-  </main>
-
-  <footer><div class="wrap">
-    <div class="footer-grid">
-      <div><div class="footer-brand">Daily Kerala Lottery Result</div><p>Clear, accessible lottery information and result chart updates.</p></div>
-      <div><h4>QUICK LINKS</h4><div class="footer-links"><a href="#latest">Latest Results</a><a href="#chart">Result Chart 2026</a><a href="#schedule">Draw Schedule</a></div></div>
-      <div><h4>IMPORTANT</h4><div class="footer-links"><a href="#about">About Us</a><a href="#about">Disclaimer</a><a href="#about">Contact</a></div></div>
-    </div>
-    <div class="copyright"><span>© 2026 DailyKeralaLotteryResult.Vip</span><span>For information only · Verify results through official sources.</span></div>
-  </div></footer>
-</body>
-</html>
+<div class="top"><div class="wrap"><span>📅 Tuesday, 22 December 2026</span><span>🏆 Win Dreams... Kerala Lottery!</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="brand-icon">🌴</span><span>DailyKeralaLotteryResult.Vip<small>KERALA LOTTERY RESULTS · CHARTS · UPDATES</small></span></a>
+<nav><a href="#home">Home</a><a href="#today">Results</a><a href="#chart">Chart</a><a href="#schedule">Schedule</a><a href="#about">About</a></nav>
+</div></header>
+<section class="hero" id="home"><div class="wrap hero-inner">
+<div><div class="eyebrow">Kerala Lottery Information Portal</div><h1>Kerala Lottery<br><span>Results</span></h1><p>Stay updated with Kerala lottery result links, date-wise charts and weekly draw information — in one simple place.</p><a class="hero-link" href="#today">CHECK TODAY'S RESULT →</a></div>
+<div class="hero-stamp"><div class="stamp-symbol">🌿</div><strong>KERALA LOTTERY</strong><small>RESULTS & INFORMATION</small></div>
+</div></section>
+<div class="wrap"><section class="today" id="today">
+<div class="today-label">Today's Result</div>
+<div><h2>Sthree Sakthi SS-551</h2><p>Kerala State Lottery · Draw result page</p></div>
+<div class="datebox"><b>📅 22 December 2026</b><span>Tuesday</span></div>
+<a class="view" href="https://dailykeralalotteryresult.vip/sthree-sakthi-ss-551-result-22-december-2026.html">▶ &nbsp; View Result&nbsp; ›</a>
+</section></div>
+<main class="wrap">
+<div class="quick">
+<a href="#recent"><div class="ico">🏆</div><b>Latest Results</b><span>Check Here →</span></a>
+<a href="#chart"><div class="ico">📊</div><b>Result Chart</b><span>2026 Archive →</span></a>
+<a href="#schedule"><div class="ico">🗓️</div><b>Lottery Schedule</b><span>Weekly Details →</span></a>
+<a href="#about"><div class="ico">ℹ️</div><b>About Kerala Lottery</b><span>Know More →</span></a>
+</div>
+<div class="columns">
+<section class="panel" id="chart"><h2>⭐ Kerala Lottery Result Chart 2026</h2><div class="panel-body"><table><thead><tr><th>Date</th><th>Lottery</th><th>Result</th></tr></thead><tbody>
+<tr><td>22 December 2026</td><td>Sthree Sakthi SS-551</td><td><a class="table-link" href="https://dailykeralalotteryresult.vip/sthree-sakthi-ss-551-result-22-december-2026.html">View →</a></td></tr>
+<tr><td>21 December 2026</td><td>Previous result</td><td>—</td></tr><tr><td>20 December 2026</td><td>Previous result</td><td>—</td></tr><tr><td>19 December 2026</td><td>Previous result</td><td>—</td></tr><tr><td>18 December 2026</td><td>Previous result</td><td>—</td></tr>
+</tbody></table></div></section>
+<section class="panel" id="recent"><h2>📢 Recent Results</h2><div class="panel-body">
+<div class="recent"><div><b>Sthree Sakthi SS-551</b><small>📅 22 December 2026</small></div><a href="https://dailykeralalotteryresult.vip/sthree-sakthi-ss-551-result-22-december-2026.html">View →</a></div>
+<div class="recent"><div><b>Previous Lottery Result</b><small>Open result archive</small></div><a href="#chart">Chart →</a></div>
+<div class="recent"><div><b>More Results</b><small>Browse date-wise results</small></div><a href="#chart">View →</a></div>
+</div></section></div>
+<section class="schedule-row" id="schedule">
+<div class="schedule-box"><h2>🗓️ Kerala Lottery Schedule</h2><b>Weekly Lottery Details</b><div class="days">
+<div class="day">Sthree Sakthi<small>Tuesday</small></div><div class="day">Karunya<small>Wednesday</small></div><div class="day">Nirmal<small>Thursday</small></div><div class="day">Win-Win<small>Friday</small></div><div class="day">Akshaya<small>Saturday</small></div><div class="day">Pournami<small>Sunday</small></div>
+</div></div><aside class="dream"><span>🏆</span>Dream Big...<br>Win Big...</aside>
+</section>
+<section class="disclaimer" id="about"><b>Disclaimer:</b> DailyKeralaLotteryResult.Vip is an independent information website and is not affiliated with the Government of Kerala or the Kerala State Lotteries Department. Verify all winning numbers and prize details through official sources. Lottery schedule details should be checked against official notifications.</section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><strong>DailyKeralaLotteryResult.Vip</strong><small>Your Kerala Lottery Results Information Portal</small></div><nav><a href="#home">Home</a><a href="#today">Results</a><a href="#chart">Chart</a><a href="#schedule">Schedule</a><a href="#about">About</a></nav></div><div class="copy"><span>© 2026 DailyKeralaLotteryResult.Vip. All Rights Reserved.</span><span>Disclaimer · Privacy Policy · Terms</span></div></div></footer>
+</body></html>
